@@ -61,7 +61,7 @@ class CardPayment implements Payment {
 }
 
 // Main Class
-public class ShoppingCartSystem {
+public class shopping {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -93,6 +93,7 @@ public class ShoppingCartSystem {
             discount = new BulkDiscount();
         } else {
             System.out.println("Invalid discount type.");
+            sc.close();
             return;
         }
 
